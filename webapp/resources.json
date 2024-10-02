@@ -1,0 +1,336 @@
+{
+    "resources": [
+        {
+            "name": "Component-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "Component-preload.js",
+            "merged": true
+        },
+        {
+            "name": "Component.js"
+        },
+        {
+            "name": "components/isComboBox-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "components/isComboBox.js"
+        },
+        {
+            "name": "controller/Main-dbg.controller.js",
+            "isDebug": true
+        },
+        {
+            "name": "controller/Main.controller.js"
+        },
+        {
+            "name": "css/style-dbg.css",
+            "isDebug": true
+        },
+        {
+            "name": "css/style.css"
+        },
+        {
+            "name": "di.code-validation.core_issues.json"
+        },
+        {
+            "name": "extended_runnable_file.html"
+        },
+        {
+            "name": "fioriHtmlRunner.html"
+        },
+        {
+            "name": "i18n/i18n.properties",
+            "raw": "i18n/i18n.properties"
+        },
+        {
+            "name": "index.html"
+        },
+        {
+            "name": "manifest.json"
+        },
+        {
+            "name": "model/models-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "model/models.js"
+        },
+        {
+            "name": "neo-app.json"
+        },
+        {
+            "name": "services/EmpresasService-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/EmpresasService.js"
+        },
+        {
+            "name": "services/EquiposServices-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/EquiposServices.js"
+        },
+        {
+            "name": "services/ExtremosServices-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/ExtremosServices.js"
+        },
+        {
+            "name": "services/OperacionesServices-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/OperacionesServices.js"
+        },
+        {
+            "name": "services/PropiedadesEquiposService-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/PropiedadesEquiposService.js"
+        },
+        {
+            "name": "services/RegionService-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/RegionService.js"
+        },
+        {
+            "name": "services/TipoEquiposService-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/TipoEquiposService.js"
+        },
+        {
+            "name": "services/TipoEquiposServiceNS-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/TipoEquiposServiceNS.js"
+        },
+        {
+            "name": "services/TplnrService-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/TplnrService.js"
+        },
+        {
+            "name": "services/oDataService-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/oDataService.js"
+        },
+        {
+            "name": "tmp/Component-preload.js",
+            "merged": true
+        },
+        {
+            "name": "tmp/Component.js"
+        },
+        {
+            "name": "tmp/components/isComboBox.js"
+        },
+        {
+            "name": "tmp/controller/Main.controller.js"
+        },
+        {
+            "name": "tmp/css/style.css"
+        },
+        {
+            "name": "tmp/extended_runnable_file.html"
+        },
+        {
+            "name": "tmp/fioriHtmlRunner.html"
+        },
+        {
+            "name": "tmp/i18n/i18n.properties",
+            "raw": "i18n/i18n.properties"
+        },
+        {
+            "name": "tmp/index.html"
+        },
+        {
+            "name": "tmp/manifest.json"
+        },
+        {
+            "name": "tmp/model/models.js"
+        },
+        {
+            "name": "tmp/services/EmpresasService.js"
+        },
+        {
+            "name": "tmp/services/EquiposServices.js"
+        },
+        {
+            "name": "tmp/services/ExtremosServices.js"
+        },
+        {
+            "name": "tmp/services/OperacionesServices.js"
+        },
+        {
+            "name": "tmp/services/PropiedadesEquiposService.js"
+        },
+        {
+            "name": "tmp/services/RegionService.js"
+        },
+        {
+            "name": "tmp/services/TipoEquiposService.js"
+        },
+        {
+            "name": "tmp/services/TipoEquiposServiceNS.js"
+        },
+        {
+            "name": "tmp/services/TplnrService.js"
+        },
+        {
+            "name": "tmp/services/oDataService.js"
+        },
+        {
+            "name": "tmp/utils/FioriComponentHelper.js"
+        },
+        {
+            "name": "tmp/utils/FioriHelper.js"
+        },
+        {
+            "name": "tmp/utils/FormatHelper.js"
+        },
+        {
+            "name": "tmp/utils/MessageBoxHelper.js"
+        },
+        {
+            "name": "tmp/utils/i18nTranslationHelper.js"
+        },
+        {
+            "name": "tmp/view/Main.view.js"
+        },
+        {
+            "name": "tmp/view/fragments/PropertiesDialog.fragment.js"
+        },
+        {
+            "name": "tmp-dbg/Component.js"
+        },
+        {
+            "name": "tmp-dbg/components/isComboBox.js"
+        },
+        {
+            "name": "tmp-dbg/controller/Main.controller.js"
+        },
+        {
+            "name": "tmp-dbg/css/style.css"
+        },
+        {
+            "name": "tmp-dbg/model/models.js"
+        },
+        {
+            "name": "tmp-dbg/services/EmpresasService.js"
+        },
+        {
+            "name": "tmp-dbg/services/EquiposServices.js"
+        },
+        {
+            "name": "tmp-dbg/services/ExtremosServices.js"
+        },
+        {
+            "name": "tmp-dbg/services/OperacionesServices.js"
+        },
+        {
+            "name": "tmp-dbg/services/PropiedadesEquiposService.js"
+        },
+        {
+            "name": "tmp-dbg/services/RegionService.js"
+        },
+        {
+            "name": "tmp-dbg/services/TipoEquiposService.js"
+        },
+        {
+            "name": "tmp-dbg/services/TipoEquiposServiceNS.js"
+        },
+        {
+            "name": "tmp-dbg/services/TplnrService.js"
+        },
+        {
+            "name": "tmp-dbg/services/oDataService.js"
+        },
+        {
+            "name": "tmp-dbg/utils/FioriComponentHelper.js"
+        },
+        {
+            "name": "tmp-dbg/utils/FioriHelper.js"
+        },
+        {
+            "name": "tmp-dbg/utils/FormatHelper.js"
+        },
+        {
+            "name": "tmp-dbg/utils/MessageBoxHelper.js"
+        },
+        {
+            "name": "tmp-dbg/utils/i18nTranslationHelper.js"
+        },
+        {
+            "name": "tmp-dbg/view/Main.view.js"
+        },
+        {
+            "name": "tmp-dbg/view/fragments/PropertiesDialog.fragment.js"
+        },
+        {
+            "name": "utils/FioriComponentHelper-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "utils/FioriComponentHelper.js"
+        },
+        {
+            "name": "utils/FioriHelper-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "utils/FioriHelper.js"
+        },
+        {
+            "name": "utils/FormatHelper-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "utils/FormatHelper.js"
+        },
+        {
+            "name": "utils/MessageBoxHelper-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "utils/MessageBoxHelper.js"
+        },
+        {
+            "name": "utils/i18nTranslationHelper-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "utils/i18nTranslationHelper.js"
+        },
+        {
+            "name": "view/Main-dbg.view.js",
+            "isDebug": true
+        },
+        {
+            "name": "view/Main.view.js"
+        },
+        {
+            "name": "view/fragments/PropertiesDialog-dbg.fragment.js",
+            "isDebug": true
+        },
+        {
+            "name": "view/fragments/PropertiesDialog.fragment.js"
+        }
+    ]
+}
