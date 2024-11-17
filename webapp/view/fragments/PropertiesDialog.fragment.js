@@ -170,7 +170,6 @@ sap.ui.jsfragment("Transener.PropiedadesEquipos.view.fragments.PropertiesDialog"
 											content: [
 												new sap.m.VBox({
 													items: [
-
 														new sap.m.HBox({
 															items: [
 																new sap.m.Label({

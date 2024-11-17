@@ -1,16 +1,19 @@
-/* Enter your custom styles here */
-.formDialog .sapMLabel{
-	margin-top: 0.5rem;
+Enter your custom styles here .formDialog .sapMLabel {
+    margin-top: 0.5rem;
 }
+
 .sapMTabStripItemLabel {
     font-weight: bold;
 }
+
 .formDialog .sapMTabContainer .sapMTSTabs .sapMTSItemCloseBtnCnt {
     display: none !important;
 }
-.MrgRight{
-	margin-right: 10px;
+
+.MrgRight {
+    margin-right: 10px;
 }
+
 .formDialog .sapMTabStrip .sapMTSTabsContainer .sapMTSTabs .sapMTabStripItem {
     padding: 0 1rem;
 }
@@ -86,19 +89,24 @@ html.sap-desktop .sapContrast.sapMFooter-CTX .sapMBtnInner:not(.sapMBtnDisabled)
     font-size: 1rem;
     font-weight: 700;
 }
-.formDialog .sapMCbHasLabel .sapMLabel{
-	margin-top: 0rem;
+
+.formDialog .sapMCbHasLabel .sapMLabel {
+    margin-top: 0rem;
 }
+
 .marginLeft10 {
-	margin-left: 10px;
+    margin-left: 10px;
 }
+
 .FlexPage {
-	padding: 10px;
+    padding: 10px;
 }
+
 .FilterPanel .sapMPanelContent {
     background: #f3f3f3;
     padding: 0;
 }
+
 .FilterPanel .customPanel header {
     background: #eaeaea
 }
@@ -121,32 +129,34 @@ html.sap-desktop .sapContrast.sapMFooter-CTX .sapMBtnInner:not(.sapMBtnDisabled)
     color: #333333;
     font-weight: 100;
 }
-html[data-sap-ui-animation='on'] .sapMTabStrip .sapMTSTabsContainer .sapMTSTabs .sapMTabStripItem{
-	display: flex;
+
+html[data-sap-ui-animation='on'] .sapMTabStrip .sapMTSTabsContainer .sapMTSTabs .sapMTabStripItem {
+    display: flex;
     justify-content: center;
     align-items: center;
 }
-.m-button{
-	margin-left:5px;
+
+.m-button {
+    margin-left: 5px;
 }
 
-button[title]:hover:after{
-	content:attr(title);
-	transition:.5s all;
-    z-index:10;
-    font-size:13px;
-    color:white;
-    top:-55%;
+button[title]:hover:after {
+    content: attr(title);
+    transition: .5s all;
+    z-index: 10;
+    font-size: 13px;
+    color: white;
+    top: -55%;
     left: 0;
-    padding:4px 10px;
+    padding: 4px 10px;
     /*border-radius:3px solid #2b609a !important;*/
-    position:absolute;
-    background:#2b609a;
+    position: absolute;
+    background: #2b609a;
     /*margin-left: -5px;*/
     /*border-width: 3px;*/
     /*border-style: solid;*/
     /*border-color: #2b609a ;*/
-     border-radius:4px;
+    border-radius: 4px;
 }
 
 
@@ -155,19 +165,21 @@ button[title]:hover:after{
 #footer.sapMFooter-CTX {
     border: none;
     background-color: #fff;
-    background-color: transparent!important;
-}
-.buttonInverted span {
-    background-color: #3a668b!important;
-    color: #fff!important;
-    font-weight: 700!important
+    background-color: transparent !important;
 }
 
-#__title0-inner{
-	color:#3a668b!important;
-	font-weight:bold;
-	cursor:default;
+.buttonInverted span {
+    background-color: #3a668b !important;
+    color: #fff !important;
+    font-weight: 700 !important
 }
+
+#__title0-inner {
+    color: #3a668b !important;
+    font-weight: bold;
+    cursor: default;
+}
+
 .buttonInverted span .sapUiIcon::before {
     font-size: 16px;
     vertical-align: top
@@ -179,10 +191,10 @@ button[title]:hover:after{
 
 .buttonRegular .sapMBtnDefault {
     text-shadow: none;
-    background-color: #fff!important;
-    color: #3a668b!important;
-    border: 1px solid #ababab!important;
-    font-weight: 700!important
+    background-color: #fff !important;
+    color: #3a668b !important;
+    border: 1px solid #ababab !important;
+    font-weight: 700 !important
 }
 
 .CustomItems {
@@ -191,65 +203,74 @@ button[title]:hover:after{
 
 .buttonRegularLight .sapMBtnDefault {
     text-shadow: none;
-    background-color: #fff!important;
-    color: #3a668b!important;
-    border: 1px solid #ababab!important
+    background-color: #fff !important;
+    color: #3a668b !important;
+    border: 1px solid #ababab !important
 }
 
 .buttonRegular .sapMBtnIcon::before,
 .buttonRegularLight .sapMBtnIcon::before {
-    color: #3a668b!important
-}
-.textBlue{
-	color:#2b609a;
-	
-}
-.font-bold{
-	font-weight:bold;
-
-}
-.saptexth5{
-	font-size:1rem;
-}
-.saptexth3{
-	font-size:1.25rem;
+    color: #3a668b !important
 }
 
-.padding-left{
-	padding-left:10px;
+.textBlue {
+    color: #2b609a;
+
 }
-.sapUiFTV{
-	font-size:20px;
+
+.font-bold {
+    font-weight: bold;
+
 }
+
+.saptexth5 {
+    font-size: 1rem;
+}
+
+.saptexth3 {
+    font-size: 1.25rem;
+}
+
+.padding-left {
+    padding-left: 10px;
+}
+
+.sapUiFTV {
+    font-size: 20px;
+}
+
 .FlexPage .customMessageStrip.sapMMsgStripInformation {
     background-color: white;
     /*#7599c1;*/
     border-color: #7599c1;
     border-width: 2px;
-    color: black/*#eff4f9*/
+    color: black
+        /*#eff4f9*/
     ;
 }
 
 .FlexPage .customMessageStrip.sapMMsgStripInformation .sapMMsgStripIcon {
-    color: black/*#eff4f9*/
+    color: black
+        /*#eff4f9*/
     ;
 }
 
 .FlexPage .customMessageStrip.sapMMsgStripInformation .sapMMsgStripMessage span {
-    color: black/*#eff4f9*/
+    color: black
+        /*#eff4f9*/
     ;
 }
 
 .customPanelTitle {
-    background-color: #fff!important;
+    background-color: #fff !important;
     border-bottom: none
 }
 
 .TablePanel {
-    width: 100%!important;
-    height: 75%!important;
+    width: 100% !important;
+    height: 75% !important;
     padding: 0 10px;
-    overflow: scroll!important
+    overflow: scroll !important
 }
 
 .FilterPanel .sapMPanelContent {
@@ -310,7 +331,7 @@ table .sapUiIcon.inactive {
 }
 
 .sapMListTbl th {
-    background: #95c5fa!important;
+    background: #95c5fa !important;
     border-bottom: 1px solid #e5e5e5
 }
 
@@ -365,23 +386,26 @@ table .sapUiIcon.inactive {
     background-color: transparent
 }
 
-.nov-width{
-	width:200px !important;
+.nov-width {
+    width: 200px !important;
 }
 
 .buttonInverted span {
-    background-color: #3a668b!important;
-    color: #fff!important;
-    font-weight: 700!important
+    background-color: #3a668b !important;
+    color: #fff !important;
+    font-weight: 700 !important
 }
-.textBlue{
-	color:#3a668b!important;
+
+.textBlue {
+    color: #3a668b !important;
 }
-#__title0-inner{
-	color:#3a668b!important;
-	font-weight:bold;
-	cursor:default;
+
+#__title0-inner {
+    color: #3a668b !important;
+    font-weight: bold;
+    cursor: default;
 }
+
 .buttonInverted span .sapUiIcon::before {
     font-size: 16px;
     vertical-align: top
@@ -393,10 +417,10 @@ table .sapUiIcon.inactive {
 
 .buttonRegular .sapMBtnDefault {
     text-shadow: none;
-    background-color: #fff!important;
-    color: #3a668b!important;
-    border: 1px solid #ababab!important;
-    font-weight: 700!important
+    background-color: #fff !important;
+    color: #3a668b !important;
+    border: 1px solid #ababab !important;
+    font-weight: 700 !important
 }
 
 .CustomItems {
@@ -405,14 +429,14 @@ table .sapUiIcon.inactive {
 
 .buttonRegularLight .sapMBtnDefault {
     text-shadow: none;
-    background-color: #fff!important;
-    color: #3a668b!important;
-    border: 1px solid #ababab!important
+    background-color: #fff !important;
+    color: #3a668b !important;
+    border: 1px solid #ababab !important
 }
 
 .buttonRegular .sapMBtnIcon::before,
 .buttonRegularLight .sapMBtnIcon::before {
-    color: #3a668b!important
+    color: #3a668b !important
 }
 
 .CustomNewDialog {
@@ -483,9 +507,14 @@ tr[data-estado="02"]>td>span.sapMText {
 }
 
 .divTets {
-	overflow:auto;
-	width: 100%;
+    overflow: auto;
+    width: 100%;
 }
-.sapMSFF{
-	width:390px !important;
+
+.sapMSFF {
+    width: 390px !important;
+}
+
+.sapMTabContainer .sapMTabContainerContent .sapMTabContainerInnerContent {
+    position: unset !important
 }
