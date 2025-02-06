@@ -54,7 +54,7 @@ sap.ui.jsview("Transener.PropiedadesEquipos.view.Main", {
 														})
 													}),
 													fields: [
-														new sap.m.isComboBox("Ubicacion", {
+														new sap.m.ComboBox("Ubicacion", {
 															width: "100%",
 															selectedKey: "{PropiedadesFilterModel>/Ubicacion}",
 															placeholder: "{i18n>tplnr}",
