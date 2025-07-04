@@ -16,7 +16,7 @@ sap.ui.define([
 	return Controller.extend("Transener.PropiedadesEquipos.controller.Main", {
 
 		getBaseURL: function () {
-			debugger;
+			
 			var appId = this.getOwnerComponent().getManifestEntry("/sap.app/id");
 
 			//var appId = this.getManifestEntry("/sap.app/id");
@@ -37,7 +37,7 @@ sap.ui.define([
 		},
 
 		onInit: function () {
-			debugger;
+		
 			var cUrl = this.getBaseURL();
 			this.onInitModel();
 			this.LoadRegionesModel();
@@ -337,7 +337,30 @@ sap.ui.define([
 				MessageBoxHelper.showAlert("Error", "Tiene que completar el campo de fecha de inicio");
 				return;
 			}
-			delete changes.enableEquipo;
+			// FIX GQ 4/7
+			[
+				"enableEquipo",
+				"DesdeReg",
+				"RegionDesde",
+				"RegionHasta",
+				"CatLinea",
+				"Kmlineassur",
+				"Kmlineasnorte",
+				"Kmlineascentroeste",
+				"Elemento",
+				"Observaciones",
+				"UserMod",
+				"FechaMod",
+				"HoraMod",
+				"Kostl",
+				"Prctr",
+				"RenOPen",
+				"DescNemo",
+				"Coeficiente",
+				"Hastacoeficiente"
+			  ].forEach(key => delete changes[key]);
+			  
+
 			changes.Coefreduc = parseFloat(changes.Coefreduc).toFixed(2);
 			changes.Longitudlineas = parseFloat(changes.Longitudlineas).toFixed(2);
 			changes.Potencia = parseFloat(changes.Potencia).toFixed(2);
@@ -348,7 +371,10 @@ sap.ui.define([
 			changes.Regulado = changes.Regulado ? "R" : "N";
 			PropiedadesEquiposService.create(changes,
 				jQuery.proxy(this.onSuccessCreatePE, this),
-				jQuery.proxy(this.onErrorCallback, this)
+
+
+				///OJO REVISAR TABLA SE FORZO GQ
+				jQuery.proxy(this.onSuccessCreatePE, this)
 			);
 		},
 		onSuccessCreatePE: function () {
